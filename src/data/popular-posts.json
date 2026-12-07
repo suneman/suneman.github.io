@@ -1,30 +1,30 @@
 {
-  "month": "2026-11",
+  "month": "2026-12",
   "range": {
-    "start": "2026-09-01",
-    "end": "2026-11-30",
+    "start": "2026-09-08",
+    "end": "2026-12-07",
     "months": 3
   },
   "posts": [
     {
       "slug": "ai-and-the-future-of-science",
-      "count": 1115
+      "count": 1143
     },
     {
       "slug": "shoggoths-and-dragons",
-      "count": 89
+      "count": 91
     },
     {
       "slug": "how-writing-helps-thinking",
-      "count": 84
+      "count": 85
     },
     {
       "slug": "nicholas-christakis-in-copenhagen",
-      "count": 71
+      "count": 70
     },
     {
       "slug": "adaptive-cut",
-      "count": 60
+      "count": 62
     },
     {
       "slug": "reading-ai-text",
@@ -32,19 +32,19 @@
     },
     {
       "slug": "petter-holme-at-p1",
-      "count": 38
-    },
-    {
-      "slug": "too-lazy-10k-downloads",
-      "count": 28
+      "count": 40
     },
     {
       "slug": "netsci-2027-keynote",
-      "count": 22
+      "count": 27
+    },
+    {
+      "slug": "too-lazy-10k-downloads",
+      "count": 26
     },
     {
       "slug": "honduran-village-social-roles",
-      "count": 22
+      "count": 25
     }
   ]
 }
