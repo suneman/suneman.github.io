@@ -1,30 +1,30 @@
 {
   "month": "2026-12",
   "range": {
-    "start": "2026-09-08",
-    "end": "2026-12-07",
+    "start": "2026-09-16",
+    "end": "2026-12-15",
     "months": 3
   },
   "posts": [
     {
       "slug": "ai-and-the-future-of-science",
-      "count": 1143
-    },
-    {
-      "slug": "shoggoths-and-dragons",
-      "count": 91
+      "count": 1151
     },
     {
       "slug": "how-writing-helps-thinking",
-      "count": 85
+      "count": 88
     },
     {
-      "slug": "nicholas-christakis-in-copenhagen",
-      "count": 70
+      "slug": "shoggoths-and-dragons",
+      "count": 88
     },
     {
       "slug": "adaptive-cut",
       "count": 62
+    },
+    {
+      "slug": "nicholas-christakis-in-copenhagen",
+      "count": 60
     },
     {
       "slug": "reading-ai-text",
@@ -36,14 +36,14 @@
     },
     {
       "slug": "netsci-2027-keynote",
+      "count": 29
+    },
+    {
+      "slug": "honduran-village-social-roles",
       "count": 27
     },
     {
       "slug": "too-lazy-10k-downloads",
-      "count": 26
-    },
-    {
-      "slug": "honduran-village-social-roles",
       "count": 25
     }
   ]
