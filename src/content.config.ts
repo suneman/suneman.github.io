@@ -14,6 +14,8 @@ const posts = defineCollection({
     images: z.array(z.string()).default([]),
     original_url: z.string().optional(),
     ai_assisted: z.boolean().default(false),
+    math: z.boolean().default(false), // loads the KaTeX stylesheet
+    bundle: z.string().optional(), // interactive figures: /assets/<bundle>/figures.css and .js
   }),
 });
 

@@ -3,7 +3,7 @@ import { getCollection, render } from "astro:content";
 import PostLayout from "../../layouts/PostLayout.astro";
 
 export async function getStaticPaths() {
-  const posts = await getCollection("posts", ({ data }) => data.status === "publish");
+  const posts = await getCollection("posts", ({ data }) => data.status === "publish" || (import.meta.env.DEV && data.status === "draft"));
   return posts.map((post) => ({
     params: { slug: post.data.slug ?? post.id },
     props: { post },
@@ -22,6 +22,8 @@ const { Content } = await render(post);
   images={post.data.images}
   original_url={post.data.original_url}
   ai_assisted={post.data.ai_assisted}
+  math={post.data.math}
+  bundle={post.data.bundle}
 >
   <Content />
 </PostLayout>

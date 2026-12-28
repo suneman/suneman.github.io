@@ -11,6 +11,8 @@ interface Props {
   images?: string[];
   original_url?: string;
   ai_assisted?: boolean;
+  math?: boolean;
+  bundle?: string;
 }
 
 const {
@@ -22,6 +24,8 @@ const {
   images = [],
   original_url,
   ai_assisted = false,
+  math = false,
+  bundle,
 } = Astro.props;
 
 const dateObj = date instanceof Date ? date : new Date(date);
@@ -37,6 +41,8 @@ const postOgImage = images[0];
 ---
 
 <BaseLayout title={title} description={description} ogImage={postOgImage}>
+  {math && <link rel="stylesheet" href="/assets/katex/katex.min.css" />}
+  {bundle && <link rel="stylesheet" href={`/assets/${bundle}/figures.css`} />}
   <article class="post">
     <header class="post-header">
       <h1>{title}</h1>
@@ -84,6 +90,7 @@ const postOgImage = images[0];
     </footer>
   </article>
 
+  {bundle && <script is:inline defer src={`/assets/${bundle}/figures.js`}></script>}
   <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
   <style>
@@ -211,6 +218,18 @@ const postOgImage = images[0];
       padding: 0.1em 0.3em;
       border-radius: 3px;
       font-size: 0.95em;
+    }
+
+    /* Math (KaTeX): long formulas scroll inside themselves on phones. */
+    .post-body :global(.katex) {
+      font-size: 1.12em;
+    }
+
+    .post-body :global(.katex-display) {
+      overflow-x: auto;
+      overflow-y: hidden;
+      padding: 0.2em 0;
+      contain: inline-size;
     }
 
     .post-body :global(hr) {

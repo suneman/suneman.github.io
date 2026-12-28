@@ -20,6 +20,9 @@
     "d3-drag": "^3.0.0",
     "d3-force": "^3.0.0",
     "d3-selection": "^3.0.0",
-    "remark-heading-id": "^1.0.1"
+    "katex": "^0.16.47",
+    "rehype-katex": "^7.0.1",
+    "remark-heading-id": "^1.0.1",
+    "remark-math": "^6.0.0"
   }
 }
