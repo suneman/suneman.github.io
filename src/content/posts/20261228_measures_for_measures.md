@@ -134,7 +134,7 @@ To summarize the matrices into a single number, we simply look at how much proba
 
 I opened the figure on *average citations*. Turns out that's the best measure overall. I start with the average just to show you what a measure that works looks like. 
 
-To understand the other measures, start with **surname**. Here, only about ten out of 100 end up back in the same decile. That's what you'd get if you assigned folks to groups at random, so the test works: a useless measure fails. 
+To understand the other measures, start with *surname*. Here, only about ten out of 100 end up back in the same decile. That's what you'd get if you assigned folks to groups at random, so the test works: a useless measure fails. 
 
 Now, let's look at the ones actually in use.
 
