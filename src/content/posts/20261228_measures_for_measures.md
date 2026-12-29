@@ -182,23 +182,21 @@ I get a correlation of 0.61 for the $h$-index, which is almost exactly his numbe
 
 ---
 
-But not to worry, dear reader. I have a great comeback.
+But not to worry, dear reader. I have a theory about what's going on. I think the prediction Hirsch sets up is mostly about productivity.
 
-Here's the thing. The total number of citations to your future papers depends on how many papers you're going to write. If you don't write any new papers, there's nothing new to cite. And if you write a lot of them, the citations add up, even if each paper only gets a few.
-
-So here's another question we could ask. 
-
-Let's come up with a new measure. And let's (humbly) call it the $s$-index. The $s$-index simply counts people's papers. If you've written 10 papers, you have an $s$-index of 10 and so on.
+To test it, I suggest a new measure. And let's (humbly) call it the $s$-index. The $s$-index simply counts people's papers. If you've written 10 papers, you have an $s$-index of 10 and so on.
 
 If we do Hirsch's math on the $s$-index, we find a correlation of 0.60. Conclusion: *The $s$-index is as good as the $h$-index*.
 
 In fairness, Hirsch tried counting papers too, although he didn't call it the $s$-index. Among his 50 physicists, the $h$-index won, 0.60 to 0.46. But with only 50 people, randomness plays a big role. When I pick 50 individuals at random from my 523 scientists, the winner is basically a coin flip!
 
-The intuition here, I think, is that people who write a lot tend to keep writing a lot (that correlation is 0.72), and more papers collect more citations in total. The prediction question that Hirsch sets up rewards productivity, and the average does poorly because it deliberately ignores productivity. (Another teaser is that I have a ton of new results on predictions that are coming out in a later post in this series, that's where the whole midnight idea comes in.)
+So people who write a lot tend to keep writing a lot (that correlation is 0.72), and more papers collect more citations in total. The prediction question that Hirsch sets up rewards productivity, and the average does poorly because it deliberately ignores productivity. 
 
-Finally, just for the record, the past does predict the future! 
+(I'm going on and on about this because I've thought a lot about predicting scientific success. Those thoughts are coming out in a later post in this series. In fact, that was the first midnight idea.)
 
-If we ask whether people with a high average go on to have a high average, the correlation is 0.44. And if I only include people who kept publishing, it's 0.59. The corresponding number reported by Hirsch is 0.23. I was joking around above, so I want to be clear here. I don't think Hirsch did anything wrong, 50 people is simply a small sample. When I pick 50 researchers at random from my full set of 523 scientists, I get his result or lower about 20% of the time.
+Finally, just for the record, Hirsch is wrong about the average citations not being predictive. He just had a too-small dataset. 
+
+If I check (in my dataset) whether people with a high average go on to have a high average, the correlation is 0.44. And if I only include people who kept publishing, it's 0.59. The corresponding number reported by Hirsch is 0.23. I don't think Hirsch did anything wrong, 50 people is simply a small sample. When I pick 50 researchers at random from my full set of 523 scientists, I get his result or lower about 20% of the time.
 
 ## Let's be precise about the $h$-index's shortcoming 
 
