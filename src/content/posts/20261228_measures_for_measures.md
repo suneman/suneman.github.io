@@ -194,7 +194,7 @@ So people who write a lot tend to keep writing a lot (that correlation is 0.72),
 
 (I'm going on and on about this because I've thought a lot about predicting scientific success. Those thoughts are coming out in a later post in this series. In fact, that was the first midnight idea.)
 
-Finally, just for the record, Hirsch is wrong about the average citations not being predictive. He just had a too-small dataset. 
+Finally, just for the record, I don't agree with Hirsch that the average isn't predictive. My guess is that his dataset was just too small. 
 
 If I check (in my dataset) whether people with a high average go on to have a high average, the correlation is 0.44. And if I only include people who kept publishing, it's 0.59. The corresponding number reported by Hirsch is 0.23. I don't think Hirsch did anything wrong, 50 people is simply a small sample. When I pick 50 researchers at random from my full set of 523 scientists, I get his result or lower about 20% of the time.
 
