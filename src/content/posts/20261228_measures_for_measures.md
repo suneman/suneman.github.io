@@ -10,6 +10,8 @@ math: true
 bundle: "measures-for-measures"
 ---
 
+<p style="font-family: var(--sans); font-size: 0.85rem; color: var(--fg-muted);">Code and supplementary information: <a href="https://github.com/suneman/measures-for-measures-revisited">github.com/suneman/measures-for-measures-revisited</a>. Data: <a href="https://doi.org/10.5281/zenodo.25790092">doi.org/10.5281/zenodo.25790092</a>.</p>
+
 ## TL;DR
 
 In this post I use beautiful visualizations to explain a fantastic way of evaluating measures of scientific excellence. I also show that the $h$-index isn't a very good way of evaluating how good an individual scientist is. 
@@ -141,7 +143,7 @@ Now, let's look at the ones actually in use.
 - **Papers per year** gets an average of 14% on the diagonal. That's barely better than sorting by last name. To be fair, the test only looks at *how* papers are cited, not at how many there are, so there's no reward for being productive. But it does tell us that knowing how many papers someone writes says almost nothing about how well they're cited.
 - **The** $h$-**index** gets an average of 29% along the diagonal.
 - **Your best paper** scores 41%. That's based on a single paper! And it beats the $h$-index.
-- **The median and the average** get 53% and 55% respectively. Basically a tie. And when they miss, they rarely miss by much. With the average, 93 out of 100 end up in the right place or in neighboring deciles.
+- **The median and the average** get 53% and 55% respectively. Basically a tie. And when they miss, they rarely miss by much. With the average, 92 out of 100 end up in the right place or in neighboring deciles.
 
 And yay for reproducibility! That's the same ranking that we found back then [1, 2], on fresh data.
 
